@@ -1,5 +1,5 @@
-"""Puzzle representation and parsing."""
+from .island import Island
+from .bridge import Bridge
+from .puzzle import Puzzle
 
-from .puzzle import Island, Puzzle
-
-__all__ = ["Island", "Puzzle"]
+__all__ = ["Island", "Bridge", "Puzzle"]
